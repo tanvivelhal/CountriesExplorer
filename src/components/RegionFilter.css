@@ -1,0 +1,16 @@
+.region-filter {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 9px 12px;
+  font-size: 0.9rem;
+  color: #222;
+  font-family: inherit;
+  cursor: pointer;
+  outline: none;
+}
+
+.region-filter:focus {
+  border-color: #3a86ff;
+  box-shadow: 0 0 0 2px rgba(58,134,255,0.15);
+}
